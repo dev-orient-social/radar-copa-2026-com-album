@@ -30,12 +30,6 @@ const noticiasCopa = [
     titulo:"Gabarito Max leva visitantes para simulados",
     texto:"Simulados e áreas premium conectadas à campanha do álbum.",
     img:"https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&q=80&w=1200"
-  },
-  {
-    tag:"Radar",
-    titulo:"Radar Conservador integra o ecossistema",
-    texto:"Notícias e campanhas ajudam na circulação do Radar Copa.",
-    img:"https://cincoregioes-star.github.io/radar-conservador-brasil/radar-conservador-brasil-logo.png"
   }
 ];
 
@@ -73,13 +67,6 @@ const parceiros = [
     texto:"Preparação com foco em redação, repertório e estudo direcionado.",
     link:"https://cincoregioes-star.github.io/matriz-educacional/?origem=radar_copa",
     img:"https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&q=80&w=1200"
-  },
-  {
-    nome:"Radar Conservador",
-    tag:"Notícias e campanhas",
-    texto:"Portal parceiro de notícias, campanhas e divulgação do Radar Copa.",
-    link:"https://cincoregioes-star.github.io/radar-conservador-brasil/?origem=radar_copa",
-    img:"https://cincoregioes-star.github.io/radar-conservador-brasil/radar-conservador-brasil-logo.png"
   }
 ];
 
